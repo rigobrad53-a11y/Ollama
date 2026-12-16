@@ -27,6 +27,16 @@ docker compose exec ollama ollama pull mistral
 
 Le serveur est alors disponible sur `http://localhost:11434`.
 
+## Interface web de chat 💬
+
+Discutez avec votre modèle dans le navigateur, comme avec ChatGPT :
+
+```bash
+python3 chat.py
+```
+
+Ouvrez ensuite **http://localhost:8000** (le serveur doit rester allumé ; `Ctrl+C` pour l'arrêter). La liste des modèles installés apparaît en haut de la page, et les réponses s'écrivent en direct.
+
 ## Utiliser le modèle
 
 Avec le client Python fourni (aucune dépendance externe, Python 3.8+) :
@@ -68,3 +78,4 @@ Voir la liste complète : `ollama run --help` ou https://ollama.com/library
 - `install.sh` — installation d'Ollama + téléchargement du modèle
 - `docker-compose.yml` — Ollama en service Docker avec volume persistant
 - `client.py` — client Python minimal pour l'API locale d'Ollama
+- `chat.py` + `chat.html` — interface web de chat pour le navigateur
